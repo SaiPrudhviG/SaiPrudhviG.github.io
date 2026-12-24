@@ -446,7 +446,7 @@ if (window.matchMedia("(hover: hover) and (pointer: fine)").matches) {
    Typing effect
    ------------------------------------------------------------ */
 const typedEl = document.getElementById("typed");
-const phrases = ["people use.", "ships.", "lasts.", "matters."];
+const phrases = ["that people use.", "that ships.", "that holds up.", "that matters."];
 let phraseIndex = 0;
 let charIndex = 0;
 let deleting = false;
@@ -475,6 +475,75 @@ if (typedEl && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
   typeLoop();
 } else if (typedEl) {
   typedEl.textContent = phrases[0];
+}
+
+/* ------------------------------------------------------------
+   Copy email
+   ------------------------------------------------------------ */
+const copyBtn = document.getElementById("copyEmail");
+const copyLabel = document.getElementById("copyEmailLabel");
+
+if (copyBtn && copyLabel) {
+  let copyReset;
+
+  const showCopied = (ok) => {
+    copyLabel.textContent = ok ? "Copied!" : "Press Ctrl+C";
+    copyBtn.classList.toggle("is-copied", ok);
+    clearTimeout(copyReset);
+    copyReset = setTimeout(() => {
+      copyLabel.textContent = "Copy email";
+      copyBtn.classList.remove("is-copied");
+    }, 2200);
+  };
+
+  // Synchronous copy that works inside the click gesture in every browser.
+  const legacyCopy = (text) => {
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "0";
+    ta.style.left = "-9999px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.focus();
+    ta.select();
+    ta.setSelectionRange(0, text.length);
+
+    let ok = false;
+    try {
+      ok = document.execCommand("copy");
+    } catch (e) {
+      ok = false;
+    }
+    ta.remove();
+    return ok;
+  };
+
+  copyBtn.addEventListener("click", () => {
+    const email = copyBtn.dataset.email || "";
+
+    if (legacyCopy(email)) {
+      showCopied(true);
+      return;
+    }
+
+    if (navigator.clipboard && window.isSecureContext) {
+      let settled = false;
+      const finish = (ok) => {
+        if (settled) return;
+        settled = true;
+        showCopied(ok);
+      };
+      navigator.clipboard.writeText(email).then(
+        () => finish(true),
+        () => finish(false)
+      );
+      setTimeout(() => finish(false), 800);
+    } else {
+      showCopied(false);
+    }
+  });
 }
 
 /* ------------------------------------------------------------

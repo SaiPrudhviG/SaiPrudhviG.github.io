@@ -13,8 +13,18 @@ A single-page, dependency-free portfolio generated from the public repositories 
 | `styles.css` | All styling, layout and animations |
 | `script.js` | Project data, filtering, scroll reveals, typing effect |
 | `favicon.svg` | Site icon |
+| `SaiPrudhviReddy_Resume.pdf` | Résumé served from the hero and contact sections |
 
 No build step, no frameworks, no npm.
+
+## What's on the page
+
+- **Hero** — headline, résumé download and quick facts
+- **About** — summary, stats, experience & education timeline, skills and certifications
+- **Featured work** — FAT-A-FOT plus three more projects
+- **Research** — LLM evaluation & calibration, prompt robustness comparison
+- **Repository archive** — all 24 public repos, filterable by language
+- **Contact** — email (button + copy-to-clipboard + visible address), LinkedIn, résumé
 
 ## Preview locally
 
@@ -35,12 +45,15 @@ Any push to `main` redeploys automatically (usually within 1–2 minutes).
 
 ## Things to personalise
 
-- **Email** — the contact section currently links to GitHub only. To add email, replace the
-  "Connect on GitHub" button in `index.html` with a `mailto:you@example.com` link.
-- **Résumé** — add a PDF next to the files and link it from the hero.
+- **Email** — `saiprudhvireddyg69@gmail.com` appears in the contact section, research note and footer
+  of `index.html` (search for it to change every occurrence).
+- **Résumé** — to update it, overwrite `SaiPrudhviReddy_Resume.pdf` with the new PDF.
+  Note that the PDF includes your phone number, which is not shown on the page itself.
 - **Project copy** — descriptions live in the `projects` array at the top of `script.js`;
   edit or add entries there and the grid updates automatically.
-- **LinkedIn / X** — add extra links in the contact section and footer.
+- **Research links** — the two research cards in `index.html` say "coming soon"; replace that
+  line with a repo/notebook link when they are public.
+- **LinkedIn** — linked in the contact section and footer.
 
 ## Notes
 
