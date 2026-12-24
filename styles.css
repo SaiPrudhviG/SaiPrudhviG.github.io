@@ -405,6 +405,16 @@ ul { list-style: none; }
 
 .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 34px; }
 
+.reel-len {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.07);
+  color: var(--muted);
+  letter-spacing: 0.02em;
+}
+
 .hero-meta {
   display: flex;
   flex-wrap: wrap;
@@ -1322,6 +1332,76 @@ ul { list-style: none; }
 
 .sep { opacity: 0.4; }
 
+/* ---------- Reel modal ---------- */
+.reel-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s ease, visibility 0.3s;
+}
+
+.reel-modal.open { opacity: 1; visibility: visible; }
+
+.reel-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(3, 4, 6, 0.88);
+  backdrop-filter: blur(10px);
+}
+
+.reel-dialog {
+  position: relative;
+  z-index: 1;
+  height: min(86vh, 900px, calc((100vw - 48px) * 16 / 9));
+  aspect-ratio: 9 / 16;
+  max-width: 100%;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  background: #000;
+  box-shadow: 0 40px 120px -30px #000, 0 0 0 1px rgba(61, 220, 132, 0.1);
+  transform: translateY(14px) scale(0.97);
+  transition: transform 0.45s var(--ease);
+}
+
+.reel-modal.open .reel-dialog { transform: none; }
+
+.reel-video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #000;
+}
+
+.reel-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(7, 8, 11, 0.72);
+  color: #fff;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  transition: background 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.reel-close svg { width: 18px; height: 18px; }
+.reel-close:hover { background: rgba(61, 220, 132, 0.2); border-color: rgba(61, 220, 132, 0.5); transform: rotate(90deg); }
+
+body.reel-open { overflow: hidden; }
+
 /* ---------- Footer ---------- */
 .footer {
   border-top: 1px solid var(--line);
@@ -1426,6 +1506,9 @@ ul { list-style: none; }
   .research-intro { margin-top: -18px; }
   .contact { padding: 100px 0 90px; }
   .contact-email { font-size: 12.5px; }
+  .reel-len { display: none; }
+  .reel-modal { padding: 14px; }
+  .reel-dialog { height: min(84vh, calc((100vw - 28px) * 16 / 9)); border-radius: 18px; }
   .footer-inner { justify-content: center; text-align: center; }
 }
 

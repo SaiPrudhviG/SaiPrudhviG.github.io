@@ -547,6 +547,44 @@ if (copyBtn && copyLabel) {
 }
 
 /* ------------------------------------------------------------
+   Reel modal
+   ------------------------------------------------------------ */
+const reelModal = document.getElementById("reelModal");
+const reelVideo = document.getElementById("reelVideo");
+const openReelBtn = document.getElementById("openReel");
+const closeReelBtn = reelModal ? reelModal.querySelector(".reel-close") : null;
+
+if (reelModal && reelVideo && openReelBtn) {
+  const openReel = () => {
+    reelModal.classList.add("open");
+    reelModal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("reel-open");
+    if (closeReelBtn) closeReelBtn.focus();
+    const play = reelVideo.play();
+    if (play && typeof play.catch === "function") play.catch(() => {});
+  };
+
+  const closeReel = () => {
+    if (!reelModal.classList.contains("open")) return;
+    reelModal.classList.remove("open");
+    reelModal.setAttribute("aria-hidden", "true");
+    document.body.classList.remove("reel-open");
+    reelVideo.pause();
+    openReelBtn.focus();
+  };
+
+  openReelBtn.addEventListener("click", openReel);
+
+  reelModal.querySelectorAll("[data-close-reel]").forEach((el) => {
+    el.addEventListener("click", closeReel);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeReel();
+  });
+}
+
+/* ------------------------------------------------------------
    Misc
    ------------------------------------------------------------ */
 document.getElementById("year").textContent = new Date().getFullYear();

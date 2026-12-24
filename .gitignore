@@ -1,5 +1,9 @@
-# reel build folder — not part of the website
-reel/
+# reel dependencies and build output (the site copies live at repo root: reel.mp4, reel-cover.jpg)
+reel/node_modules/
+reel/reel.mp4
+reel/reel-cover.png
+reel/frame-*.png
+reel/assets/bed.wav
 
 # local noise
 *.log

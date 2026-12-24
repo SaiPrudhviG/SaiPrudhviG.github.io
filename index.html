@@ -83,6 +83,10 @@
               Explore my work
               <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
             </a>
+            <button class="btn btn-ghost" type="button" id="openReel" aria-haspopup="dialog" aria-controls="reelModal">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.14v13.72a1 1 0 0 0 1.52.85l11.14-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z"/></svg>
+              Watch reel <span class="reel-len">0:42</span>
+            </button>
             <a href="SaiPrudhviReddy_Resume.pdf" download class="btn btn-outline">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M12 3v12m0 0 4-4m-4 4-4-4M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
               Download résumé
@@ -572,6 +576,20 @@
       </div>
     </div>
   </footer>
+
+  <!-- ===== REEL MODAL ===== -->
+  <div class="reel-modal" id="reelModal" aria-hidden="true">
+    <div class="reel-backdrop" data-close-reel></div>
+    <div class="reel-dialog" role="dialog" aria-modal="true" aria-label="Portfolio promo reel — 42 seconds">
+      <button class="reel-close" type="button" aria-label="Close reel" data-close-reel>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+      <video class="reel-video" id="reelVideo" controls playsinline preload="none" poster="reel-cover.jpg" width="1080" height="1920">
+        <source src="reel.mp4" type="video/mp4" />
+        Your browser cannot play this video. <a href="reel.mp4">Open the reel</a>.
+      </video>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>

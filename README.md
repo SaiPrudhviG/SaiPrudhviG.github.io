@@ -14,12 +14,14 @@ A single-page, dependency-free portfolio generated from the public repositories 
 | `script.js` | Project data, filtering, scroll reveals, typing effect |
 | `favicon.svg` | Site icon |
 | `SaiPrudhviReddy_Resume.pdf` | Résumé served from the hero and contact sections |
+| `reel.mp4` | 42-second vertical promo reel (1080×1920), opened in a modal from the hero |
+| `reel-cover.jpg` | Poster image for the reel |
 
-No build step, no frameworks, no npm.
+No build step, no frameworks, no npm. The reel's source and renderer live in `reel/`; see `reel/README.md` to re-render it (`node_modules` and build output are git-ignored).
 
 ## What's on the page
 
-- **Hero** — headline, résumé download and quick facts
+- **Hero** — headline, résumé download, "Watch reel" modal and quick facts
 - **About** — summary, stats, experience & education timeline, skills and certifications
 - **Featured work** — FAT-A-FOT plus three more projects
 - **Research** — LLM evaluation & calibration, prompt robustness comparison
@@ -49,6 +51,8 @@ Any push to `main` redeploys automatically (usually within 1–2 minutes).
   of `index.html` (search for it to change every occurrence).
 - **Résumé** — to update it, overwrite `SaiPrudhviReddy_Resume.pdf` with the new PDF.
   Note that the PDF includes your phone number, which is not shown on the page itself.
+- **Reel** — to update it, re-render in `reel/` (see `reel/README.md`), then copy
+  `reel/reel.mp4` over `reel.mp4` and re-export `reel-cover.jpg` from `reel/reel-cover.png`.
 - **Project copy** — descriptions live in the `projects` array at the top of `script.js`;
   edit or add entries there and the grid updates automatically.
 - **Research links** — the two research cards in `index.html` say "coming soon"; replace that
