@@ -1,0 +1,7 @@
+# reel build folder — not part of the website
+reel/
+
+# local noise
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,52 @@
+# Portfolio — G Sai Prudhvi Reddy
+
+**Live:** https://saiprudhvig.github.io/
+
+A single-page, dependency-free portfolio generated from the public repositories at
+[github.com/SaiPrudhviG](https://github.com/SaiPrudhviG?tab=repositories).
+
+## Files
+
+| File | Purpose |
+| --- | --- |
+| `index.html` | Page structure and copy |
+| `styles.css` | All styling, layout and animations |
+| `script.js` | Project data, filtering, scroll reveals, typing effect |
+| `favicon.svg` | Site icon |
+
+No build step, no frameworks, no npm.
+
+## Preview locally
+
+```powershell
+# from the portfolio folder
+npx serve .
+# or
+node -e "const h=require('http'),f=require('fs');h.createServer((q,s)=>{let p=q.url==='/'?'/index.html':q.url;f.readFile(__dirname+p,(e,d)=>{if(e){s.writeHead(404);return s.end()}s.end(d)})}).listen(8000)"
+```
+
+Then open http://localhost:8000.
+
+## Hosting
+
+Hosted with GitHub Pages from the `main` branch of
+[`SaiPrudhviG/SaiPrudhviG.github.io`](https://github.com/SaiPrudhviG/SaiPrudhviG.github.io).
+Any push to `main` redeploys automatically (usually within 1–2 minutes).
+
+## Things to personalise
+
+- **Email** — the contact section currently links to GitHub only. To add email, replace the
+  "Connect on GitHub" button in `index.html` with a `mailto:you@example.com` link.
+- **Résumé** — add a PDF next to the files and link it from the hero.
+- **Project copy** — descriptions live in the `projects` array at the top of `script.js`;
+  edit or add entries there and the grid updates automatically.
+- **LinkedIn / X** — add extra links in the contact section and footer.
+
+## Notes
+
+- Project details (names, languages, stars, years, links) were pulled from the GitHub API
+  for the account's public repositories.
+- The language percentages in the About section are approximate repository counts, not
+  byte counts.
+- Animations respect `prefers-reduced-motion`.
+- `reel/` is a local build folder for the promo video and is ignored by git.

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G Sai Prudhvi Reddy — Android & Software Developer</title>
+  <meta name="description" content="Portfolio of G Sai Prudhvi Reddy — Android app developer from Suryapet, India. 24 open-source repositories across Java, C#, HTML and R." />
+  <meta name="theme-color" content="#07080b" />
+
+  <meta property="og:title" content="G Sai Prudhvi Reddy — Android & Software Developer" />
+  <meta property="og:description" content="Android apps, desktop software and data experiments — built and shipped on GitHub." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/38295435?v=4" />
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="Home">
+        <span class="brand-mark">SP</span>
+        <span class="brand-text">Sai Prudhvi</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" data-nav>About</a></li>
+        <li><a href="#work" data-nav>Work</a></li>
+        <li><a href="#projects" data-nav>Projects</a></li>
+        <li><a href="#contact" data-nav>Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a class="btn btn-ghost btn-sm" href="https://github.com/SaiPrudhviG" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.4-1.27.74-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+          GitHub
+        </a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="home">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
+      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">
+            <span class="pulse-dot"></span>
+            Available for opportunities
+          </p>
+
+          <h1 class="hero-title reveal">
+            I build <span class="grad-text">Android apps</span><br />
+            &amp; software that<br />
+            <span class="type-wrap"><span class="typed" id="typed"></span><span class="caret"></span></span>
+          </h1>
+
+          <p class="hero-sub reveal">
+            I'm <strong>G Sai Prudhvi Reddy</strong> — a developer from Suryapet, India.
+            I turn ideas into working products: mobile apps in Java, desktop tools in C#,
+            and data experiments in R.
+          </p>
+
+          <div class="hero-cta reveal">
+            <a href="#work" class="btn btn-primary">
+              Explore my work
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+            </a>
+            <a href="https://github.com/SaiPrudhviG?tab=repositories" target="_blank" rel="noopener" class="btn btn-outline">
+              View repositories
+            </a>
+          </div>
+
+          <div class="hero-meta reveal">
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+              Suryapet, India
+            </span>
+            <span class="meta-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="m8 6-5 6 5 6m8-12 5 6-5 6"/></svg>
+              24 public repositories
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="avatar-ring">
+            <img src="https://avatars.githubusercontent.com/u/38295435?v=4" alt="G Sai Prudhvi Reddy" class="avatar" width="180" height="180" decoding="async" />
+            <span class="ring-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path fill="currentColor" d="M17.6 9.5 20 7.1 16.9 4 14.5 6.4a6.5 6.5 0 0 0-2-.8V2h-4.5v3.6a6.5 6.5 0 0 0-2 .8L3.6 4 1 6.6l2.4 2.4a6.5 6.5 0 0 0-.8 2H0v4.5h2.6c.2.7.4 1.4.8 2L1 19.9 3.6 22.5l2.4-2.4c.6.4 1.3.7 2 .8V24h4.5v-3.1c.7-.1 1.4-.4 2-.8l2.4 2.4 2.6-2.6-2.4-2.4c.4-.6.7-1.3.8-2H24V9.5h-3.1c-.1-.7-.4-1.4-.8-2Z" transform="translate(0 -1) scale(.92)"/></svg>
+            </span>
+          </div>
+
+          <div class="code-card">
+            <div class="code-head">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="code-title">Developer.java</span>
+            </div>
+            <pre class="code-body"><code><span class="c-key">public class</span> <span class="c-cls">Developer</span> {
+  <span class="c-key">private final</span> String name = <span class="c-str">"Sai Prudhvi"</span>;
+  <span class="c-key">private final</span> String[] stack = {
+    <span class="c-str">"Java"</span>, <span class="c-str">"Android"</span>, <span class="c-str">"C#"</span>, <span class="c-str">"R"</span>
+  };
+
+  <span class="c-key">public void</span> <span class="c-fn">build</span>() {
+    <span class="c-cls">Idea</span> idea = <span class="c-key">new</span> <span class="c-cls">Idea</span>(<span class="c-str">"solve a real problem"</span>);
+    <span class="c-key">while</span> (!idea.isShipped()) {
+      learn(); code(); iterate();
+    }
+  }
+}</code></pre>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Java</span><i>✦</i><span>Android SDK</span><i>✦</i><span>Material Design</span><i>✦</i>
+          <span>SQLite</span><i>✦</i><span>REST APIs</span><i>✦</i><span>C# / .NET</span><i>✦</i>
+          <span>HTML &amp; CSS</span><i>✦</i><span>R / ggplot2</span><i>✦</i><span>Git</span><i>✦</i>
+          <span>Java</span><i>✦</i><span>Android SDK</span><i>✦</i><span>Material Design</span><i>✦</i>
+          <span>SQLite</span><i>✦</i><span>REST APIs</span><i>✦</i><span>C# / .NET</span><i>✦</i>
+          <span>HTML &amp; CSS</span><i>✦</i><span>R / ggplot2</span><i>✦</i><span>Git</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">01 — About</p>
+          <h2 class="section-title">Curious builder,<br /><span class="dim">hands-on problem solver.</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy">
+            <p class="lead reveal">
+              I started out building Android apps to understand how software actually feels
+              in someone's hands — and never really stopped.
+            </p>
+            <p class="reveal">
+              My work spans <strong>native Android development in Java</strong> (Bluetooth, location,
+              notifications, RecyclerView, Glide), <strong>desktop applications in C#/.NET</strong>,
+              and <strong>web interfaces in HTML &amp; CSS</strong>. I've also explored data
+              visualisation in R — turning a WhatsApp chat export into monthly message charts.
+            </p>
+            <p class="reveal">
+              My favourite project is <strong>FAT-A-FOT</strong>, a complete food-ordering
+              ecosystem I designed as a capstone: a customer app, a shopkeeper console,
+              and a delivery-partner app working as one product.
+            </p>
+
+            <div class="about-tags reveal">
+              <span>Android</span><span>Java</span><span>C#</span><span>.NET WinForms</span>
+              <span>HTML / CSS</span><span>R</span><span>SQLite</span><span>Git</span>
+            </div>
+          </div>
+
+          <aside class="stats-card reveal">
+            <div class="stat">
+              <span class="stat-num" data-count="24">0</span>
+              <span class="stat-label">Public repos</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="6">0</span>
+              <span class="stat-label">Languages used</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="3">0</span>
+              <span class="stat-label">Apps in FAT-A-FOT</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="8">0</span>
+              <span class="stat-label">Years building</span>
+            </div>
+
+            <div class="lang-bars">
+              <div class="lang-bar">
+                <span class="lang-name"><i style="--c:#f89820"></i>Java</span>
+                <span class="bar"><b style="--w:67%;--c:#f89820"></b></span>
+                <span class="lang-pct">67%</span>
+              </div>
+              <div class="lang-bar">
+                <span class="lang-name"><i style="--c:#e34c26"></i>HTML</span>
+                <span class="bar"><b style="--w:13%;--c:#e34c26"></b></span>
+                <span class="lang-pct">13%</span>
+              </div>
+              <div class="lang-bar">
+                <span class="lang-name"><i style="--c:#178600"></i>C#</span>
+                <span class="bar"><b style="--w:4%;--c:#178600"></b></span>
+                <span class="lang-pct">4%</span>
+              </div>
+              <div class="lang-bar">
+                <span class="lang-name"><i style="--c:#198ce7"></i>R</span>
+                <span class="bar"><b style="--w:4%;--c:#198ce7"></b></span>
+                <span class="lang-pct">4%</span>
+              </div>
+              <div class="lang-bar">
+                <span class="lang-name"><i style="--c:#f34b7d"></i>C++</span>
+                <span class="bar"><b style="--w:4%;--c:#f34b7d"></b></span>
+                <span class="lang-pct">4%</span>
+              </div>
+              <div class="lang-bar">
+                <span class="lang-name"><i style="--c:#8b949e"></i>Other</span>
+                <span class="bar"><b style="--w:8%;--c:#8b949e"></b></span>
+                <span class="lang-pct">8%</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FEATURED ===== -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">02 — Featured work</p>
+          <h2 class="section-title">Projects I'm<br /><span class="dim">proud of.</span></h2>
+        </div>
+
+        <div class="featured-grid">
+
+          <article class="feature-card feature-main reveal">
+            <div class="feature-glow" aria-hidden="true"></div>
+            <div class="feature-top">
+              <span class="pill pill-live"><span class="pulse-dot"></span>Capstone ecosystem</span>
+              <span class="feature-year">2019</span>
+            </div>
+            <h3 class="feature-title">FAT-A-FOT</h3>
+            <p class="feature-tagline">A three-app food ordering platform</p>
+            <p class="feature-desc">
+              A Zomato-style system split into three focused Android applications sharing one
+              product vision: customers browse and order, shopkeepers manage menus and orders,
+              and delivery partners handle drop-offs. Built entirely in Java.
+            </p>
+
+            <ul class="feature-apps">
+              <li>
+                <span class="app-icon">🍔</span>
+                <div>
+                  <strong>Customer App</strong>
+                  <small>Browse, order &amp; track</small>
+                </div>
+                <a href="https://github.com/SaiPrudhviG/fat-a-fotUserCap" target="_blank" rel="noopener" aria-label="Customer app repository">↗</a>
+              </li>
+              <li>
+                <span class="app-icon">🏪</span>
+                <div>
+                  <strong>Shopkeeper Console</strong>
+                  <small>Menus, pricing &amp; fulfilment</small>
+                </div>
+                <a href="https://github.com/SaiPrudhviG/fat-a-fot-shopkeeperCapstone" target="_blank" rel="noopener" aria-label="Shopkeeper app repository">↗</a>
+              </li>
+              <li>
+                <span class="app-icon">🛵</span>
+                <div>
+                  <strong>Delivery Partner App</strong>
+                  <small>Assignments &amp; delivery status</small>
+                </div>
+                <a href="https://github.com/SaiPrudhviG/fat-a-fot-deliveryboy" target="_blank" rel="noopener" aria-label="Delivery app repository">↗</a>
+              </li>
+            </ul>
+
+            <div class="feature-tags">
+              <span>Java</span><span>Android</span><span>SQLite</span><span>Multi-app architecture</span>
+            </div>
+          </article>
+
+          <div class="feature-side">
+            <article class="feature-card small reveal">
+              <div class="feature-top">
+                <span class="pill">Desktop</span>
+                <span class="feature-year">2019</span>
+              </div>
+              <h3 class="feature-title sm">Food Ordering<br />Management System</h3>
+              <p class="feature-desc">
+                A Windows desktop application in C#/.NET for running a restaurant's ordering
+                workflow — menu handling, order capture and billing.
+              </p>
+              <div class="feature-tags"><span>C#</span><span>.NET</span><span>WinForms</span></div>
+              <a class="feature-link" href="https://github.com/SaiPrudhviG/Food-Ordering-Management-System" target="_blank" rel="noopener">
+                View repository <span>↗</span>
+              </a>
+            </article>
+
+            <article class="feature-card small reveal">
+              <div class="feature-top">
+                <span class="pill">Data</span>
+                <span class="feature-year">2021</span>
+              </div>
+              <h3 class="feature-title sm">WhatsApp<br />Data Analyser</h3>
+              <p class="feature-desc">
+                Parses exported WhatsApp chats and visualises message volume month by month —
+                a small R project exploring real personal data.
+              </p>
+              <div class="feature-tags"><span>R</span><span>ggplot2</span><span>Data viz</span></div>
+              <a class="feature-link" href="https://github.com/SaiPrudhviG/WhatsAppDataAnalyser" target="_blank" rel="noopener">
+                View repository <span>↗</span>
+              </a>
+            </article>
+
+            <article class="feature-card small reveal">
+              <div class="feature-top">
+                <span class="pill">Web</span>
+                <span class="feature-year">2019</span>
+              </div>
+              <h3 class="feature-title sm">Banking<br />Management System</h3>
+              <p class="feature-desc">
+                Two-role banking portal with separate manager and customer logins,
+                account operations and transaction flows.
+              </p>
+              <div class="feature-tags"><span>HTML</span><span>Java</span><span>Auth</span></div>
+              <a class="feature-link" href="https://github.com/SaiPrudhviG/BankingManagementSystem" target="_blank" rel="noopener">
+                View repository <span>↗</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ALL PROJECTS ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="section-kicker">03 — Repository archive</p>
+          <h2 class="section-title">Everything else<br /><span class="dim">I've shipped &amp; learned from.</span></h2>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filter projects by language">
+          <button class="chip is-active" data-filter="all">All <span>24</span></button>
+          <button class="chip" data-filter="Java">Java <span>16</span></button>
+          <button class="chip" data-filter="HTML">HTML <span>3</span></button>
+          <button class="chip" data-filter="C#">C# <span>1</span></button>
+          <button class="chip" data-filter="R">R <span>1</span></button>
+          <button class="chip" data-filter="C++">C++ <span>1</span></button>
+          <button class="chip" data-filter="Other">Other <span>2</span></button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+        <p class="empty-state" id="emptyState" hidden>No repositories in this language yet.</p>
+
+        <div class="archive-cta reveal">
+          <a class="btn btn-outline" href="https://github.com/SaiPrudhviG?tab=repositories" target="_blank" rel="noopener">
+            See all 24 on GitHub
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M9 7h8v8"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="contact-orb" aria-hidden="true"></div>
+      <div class="container">
+        <div class="contact-inner reveal">
+          <p class="section-kicker">04 — Contact</p>
+          <h2 class="contact-title">Let's build<br /><span class="grad-text">something real.</span></h2>
+          <p class="contact-sub">
+            Open to Android, software development and entry-level engineering roles.
+            The fastest way to reach me is GitHub — or drop a mail.
+          </p>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary btn-lg" href="https://github.com/SaiPrudhviG" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.73.5.5 5.73.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.34-1.3-1.7-1.3-1.7-1.06-.72.08-.7.08-.7 1.17.08 1.78 1.2 1.78 1.2 1.04 1.79 2.73 1.27 3.4.97.1-.76.4-1.27.74-1.56-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.8 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.84 1.18 3.1 0 4.43-2.69 5.4-5.25 5.69.41.35.78 1.05.78 2.12v3.14c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"/></svg>
+              Connect on GitHub
+            </a>
+            <a class="btn btn-outline btn-lg" href="https://github.com/SaiPrudhviG?tab=repositories" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/></svg>
+              View repositories
+            </a>
+          </div>
+
+          <div class="contact-meta">
+            <span>Suryapet, Telangana, India</span>
+            <span class="sep">·</span>
+            <span>Open to remote &amp; on-site</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> G Sai Prudhvi Reddy. Built by hand, deployed on the web.</p>
+      <div class="footer-links">
+        <a href="https://github.com/SaiPrudhviG" target="_blank" rel="noopener">GitHub</a>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
